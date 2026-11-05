@@ -7,7 +7,7 @@ main:
     pdf: https://aclanthology.org/2026.findings-aacl.170.pdf
     bibtex: https://aclanthology.org/2026.findings-aacl.170.bib
     image: ./assets/img/teaser_one_prompt.png
-    notes: Accept
+    notes: First Author
 
   - title: "PolyWorkBench: Benchmarking LLM Agents for Cross-Lingual Long-Horizon Workflows"
     authors: <strong>Hongliang Li*</strong>, Yijin Liu, Zhiwei Zhang*, Zihe Liu, Xinyue Lou, Jinan Xu, Fandong Meng, Kaiyu Huang
@@ -16,7 +16,7 @@ main:
     pdf: https://arxiv.org/pdf/2607.06008.pdf
     bibtex: https://arxiv.org/abs/2607.06008
     image: ./assets/img/teaser_polywork.png
-    notes: Preprint
+    notes: Equal Contribution · Preprint
 
   - title: "Language-Coupled Reinforcement Learning for Multilingual Retrieval-Augmented Generation"
     authors: Rui Qi, Fengran Mo, Yufeng Chen, Xue Zhang, Shuo Wang, <strong>Hongliang Li</strong>, Jinan Xu, Meng Jiang, Jian-Yun Nie, Kaiyu Huang
@@ -64,7 +64,7 @@ main:
     code: https://github.com/HLiang-Lee/MCD
     bibtex: https://aclanthology.org/2025.findings-emnlp.200.bib
     image: ./assets/img/teaser_1.png
-    notes: Accept
+    notes: First Author
 
   - title: Multi-Stage LLM Fine-Tuning with a Continual Learning Setting
     authors: Changhao Guan, Chao Huang, <strong>Hongliang Li</strong>, You Li, Ning Cheng, Zihe Liu, Yufeng Chen, Jinan Xu, Jian Liu
@@ -84,4 +84,4 @@ main:
     code: https://github.com/cs-liangchen-work/NovelIE
     bibtex: https://aclanthology.org/2023.findings-emnlp.53.bib
     image: ./assets/img/teaser_4.png
-    notes: Accept
+    notes: Equal Contribution

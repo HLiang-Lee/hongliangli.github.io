@@ -1,49 +1,41 @@
 # Basic Information 
 title: Hongliang Li
 position: Ph.D. Student
-affiliation: Xiamen University & FYUST
+title_affiliation: Xiamen University & FYUST
+affiliation: Xiamen University
+affiliation_link: https://www.xmu.edu.cn/
+affiliation2: FYUST
+affiliation_link2: http://en.fyust.edu.cn/
 email: hongliangli@stu.xmu.edu.cn
 email2: superhanslerli@gmail.com
 
 # Search Engine Optimization (SEO)
-# The following information is used to improve the website traffic from search engines, e.g., Google.
 keywords: Hongliang Li, multilingual LLMs, long-horizon agents, agentic RL, Xiamen University, FYUST
 description: Homepage of Hongliang Li, Ph.D. student at Xiamen University & Fuyao University of Science and Technology (FYUST).
 canonical: https://hliang-lee.github.io/hongliangli/
 
 # Links 
-# If you don't need one of them, you may delete the corresponding line.
 google_scholar: https://scholar.google.com/citations?user=p_l_X-EAAAAJ&hl=zh-CN
 github_link: https://github.com/HLiang-Lee
+orcid_link: https://orcid.org/0009-0007-7950-5712
 
-
-# Images (e.g., your profile picture and your website's favicon) 
-# "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
+# Images
 avatar: ./assets/img/avatar.png
 favicon: ./assets/img/favicon.png
 favicon_dark: ./assets/img/favicon-dark.png
 
 # Footnote
-# You may use the option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
 enable_footnote: true
 
 # Auto Dark Mode
-# You may use the option to disable the automatic dark theme
 auto_dark_mode: true
 
 # Font
-# You can use this option to choose between Serif or Sans Serif fonts.
 font: "Serif" # or "Sans Serif"
 
-# Google Analytics ID
-# Please remove this if you don't use Google Analytics
-google_analytics: UA-111540567-4
-
 # Use this project as a remote theme for GitHub Pages
-# See the guide here: https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-a-theme-to-your-github-pages-site-using-jekyll
 remote_theme: yaoyao-liu/minimal-light
 
-# The following files will be removed from the generated website.
 exclude:
   - Gemfile
   - Gemfile.lock
