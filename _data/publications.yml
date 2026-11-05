@@ -1,12 +1,63 @@
 main:
 
+  - title: "One Prompt Does Not Fit All: Self-Meta-Evolve for Personalized Information Extraction"
+    authors: <strong>Hongliang Li</strong>, Lu Wang, Yong Xu, Hanyang Chen, Zhitao Hou, Xiaoting Qin, Song Ge, Qingwei Lin, Dongmei Zhang
+    conference_short: AACL 2026
+    conference: Findings of the Association for Computational Linguistics, AACL-IJCNLP 2026.
+    pdf: https://aclanthology.org/2026.findings-aacl.170.pdf
+    bibtex: https://aclanthology.org/2026.findings-aacl.170.bib
+    notes: Accept
+
+  - title: "PolyWorkBench: Benchmarking LLM Agents for Cross-Lingual Long-Horizon Workflows"
+    authors: <strong>Hongliang Li*</strong>, Yijin Liu, Zhiwei Zhang*, Zihe Liu, Xinyue Lou, Jinan Xu, Fandong Meng, Kaiyu Huang
+    conference_short: arXiv
+    conference: arXiv preprint arXiv:2607.06008
+    pdf: https://arxiv.org/pdf/2607.06008.pdf
+    bibtex: https://arxiv.org/abs/2607.06008
+    notes: Preprint
+
+  - title: "Language-Coupled Reinforcement Learning for Multilingual Retrieval-Augmented Generation"
+    authors: Rui Qi, Fengran Mo, Yufeng Chen, Xue Zhang, Shuo Wang, <strong>Hongliang Li</strong>, Jinan Xu, Meng Jiang, Jian-Yun Nie, Kaiyu Huang
+    conference_short: ACL 2026
+    conference: Findings of the Association for Computational Linguistics, ACL 2026.
+    pdf: https://aclanthology.org/2026.findings-acl.700.pdf
+    code: https://github.com/Cherry-qwq/LcRL-Open
+    bibtex: https://aclanthology.org/2026.findings-acl.700.bib
+    notes: Accept
+
+  - title: "Group-Merger: A LoRA-based Framework for Multilingual Continual Learning"
+    authors: Weijian Yi, <strong>Hongliang Li</strong>, Jinan Xu
+    conference_short: MeLLM 2026
+    conference: Proceedings of the 1st Workshop on Multilinguality in the Era of Large Language Models (MeLLM 2026).
+    pdf: https://aclanthology.org/2026.mellm-1.30.pdf
+    bibtex: https://aclanthology.org/2026.mellm-1.30.bib
+    notes: Accept
+
+  - title: "Beyond English: Uncovering the Multilingual Gap in Vision-Language-Action Models"
+    authors: Hanyang Chen, <strong>Hongliang Li</strong>, Jiarui Cao, Yang Jiang, Haonan Wen, Kaiyu Huang, Shengnan Guo, Huaiyu Wan
+    conference_short: arXiv
+    conference: arXiv preprint arXiv:2606.15714
+    pdf: https://arxiv.org/pdf/2606.15714.pdf
+    bibtex: https://arxiv.org/abs/2606.15714
+    notes: Preprint
+
+  - title: "A Survey on Large Language Models with Multilingualism: Recent Advances and New Frontiers"
+    authors: Kaiyu Huang, Fengran Mo, Xinyu Zhang, <strong>Hongliang Li</strong>, You Li, Yuanchi Zhang, Weijian Yi, Yulong Mao, Jinchen Liu, Yuzhuang Xu, Jinan Xu, Jian-Yun Nie, Yang Liu
+    conference_short: AI Review
+    conference: Artificial Intelligence Review, 2026.
+    pdf: https://link.springer.com/article/10.1007/s10462-026-11534-5
+    code: https://github.com/kaiyuhwang/MLLM-Survey
+    bibtex: https://arxiv.org/abs/2405.10936
+    image: ./assets/img/teaser_3.png
+    notes: Journal
+
   - title: Multilingual Collaborative Defense for Large Language Models
     authors: <strong>Hongliang Li</strong>, Jinan Xu, Gengping Cui, Changhao Guan, Fengran Mo, Kaiyu Huang
     conference_short: EMNLP 2025
     conference: Findings of the Association for Computational Linguistics, EMNLP 2025.
-    pdf: https://arxiv.org/pdf/2505.11835.pdf
+    pdf: https://aclanthology.org/2025.findings-emnlp.200.pdf
     code: https://github.com/HLiang-Lee/MCD
-    bibtex: https://arxiv.org/src/2505.11835
+    bibtex: https://aclanthology.org/2025.findings-emnlp.200.bib
     image: ./assets/img/teaser_1.png
     notes: Accept
 
@@ -16,27 +67,16 @@ main:
     conference: Findings of the Association for Computational Linguistics, NAACL 2025.
     pdf: https://aclanthology.org/2025.findings-naacl.303.pdf
     code: https://github.com/jingtian11/Multi-Stage-Learning
-    bibtex: https://github.com/jingtian11/Multi-Stage-Learning
+    bibtex: https://aclanthology.org/2025.findings-naacl.303.bib
     image: ./assets/img/teaser_2.png
     notes: Accept
-
-  - title: A survey on large language models with multilingualism:Recent advances and new frontiers
-    authors: Kaiyu Huang, Fengran Mo, Xinyu Zhang, <strong>Hongliang Li</strong>, You Li, Yuanchi Zhang, Weijian Yi, Yulong Mao, Jinchen Liu, Yuzhuang Xu, Jinan Xu, Jian-Yun Nie, Yang Liu
-    conference_short: arXiv
-    conference: arXiv preprint arXiv:2405.10936
-    pdf: https://arxiv.org/pdf/2405.10936.pdf
-    code: https://github.com/kaiyuhwang/MLLM-Survey
-    bibtex: https://arxiv.org/src/2405.10936
-    image: ./assets/img/teaser_3.png
-    notes: Preprint
 
   - title: Novel slot detection with an incremental setting
     authors: Chen Liang*, <strong>Hongliang Li*</strong>, Changhao Guan*, Qingbin Liu, Jian Liu, Jinan Xu, Zhe Zhao
     conference_short: EMNLP 2023
-    conference: Findings of the Association for Computational Linguistics, EMNLP 2023
+    conference: Findings of the Association for Computational Linguistics, EMNLP 2023.
     pdf: https://aclanthology.org/2023.findings-emnlp.53.pdf
     code: https://github.com/cs-liangchen-work/NovelIE
-    bibtex: https://aclanthology.org/2023.findings-emnlp.53.pdf
+    bibtex: https://aclanthology.org/2023.findings-emnlp.53.bib
     image: ./assets/img/teaser_4.png
     notes: Accept
-

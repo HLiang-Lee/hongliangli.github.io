@@ -1,18 +1,18 @@
 # Basic Information 
 title: Hongliang Li
-position: MS. Student
-affiliation: Beijing Jiao Tong University
-email: hongliangli@bjtu.edu.cn
+position: Ph.D. Student
+affiliation: Xiamen University & FYUST
+email: superhanslerli@gmail.com
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: The Minimal Light is a simple and elegant jekyll theme for academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
+keywords: Hongliang Li, multilingual LLMs, long-horizon agents, agentic RL, Xiamen University, FYUST
+description: Homepage of Hongliang Li, Ph.D. student at Xiamen University & Fuyao University of Science and Technology (FYUST).
+canonical: https://hliang-lee.github.io/hongliangli/
 
 # Links 
 # If you don't need one of them, you may delete the corresponding line.
-google_scholar: https://scholar.google.com/citations?user=p_l_X-EAAAAJ&hl=zh-CN/
+google_scholar: https://scholar.google.com/citations?user=p_l_X-EAAAAJ&hl=zh-CN
 github_link: https://github.com/HLiang-Lee
 
 
