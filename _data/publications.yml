@@ -6,6 +6,7 @@ main:
     conference: Findings of the Association for Computational Linguistics, AACL-IJCNLP 2026.
     pdf: https://aclanthology.org/2026.findings-aacl.170.pdf
     bibtex: https://aclanthology.org/2026.findings-aacl.170.bib
+    image: ./assets/img/teaser_one_prompt.png
     notes: Accept
 
   - title: "PolyWorkBench: Benchmarking LLM Agents for Cross-Lingual Long-Horizon Workflows"
@@ -14,6 +15,7 @@ main:
     conference: arXiv preprint arXiv:2607.06008
     pdf: https://arxiv.org/pdf/2607.06008.pdf
     bibtex: https://arxiv.org/abs/2607.06008
+    image: ./assets/img/teaser_polywork.png
     notes: Preprint
 
   - title: "Language-Coupled Reinforcement Learning for Multilingual Retrieval-Augmented Generation"
@@ -23,6 +25,7 @@ main:
     pdf: https://aclanthology.org/2026.findings-acl.700.pdf
     code: https://github.com/Cherry-qwq/LcRL-Open
     bibtex: https://aclanthology.org/2026.findings-acl.700.bib
+    image: ./assets/img/teaser_lcrl.png
     notes: Accept
 
   - title: "Group-Merger: A LoRA-based Framework for Multilingual Continual Learning"
@@ -31,6 +34,7 @@ main:
     conference: Proceedings of the 1st Workshop on Multilinguality in the Era of Large Language Models (MeLLM 2026).
     pdf: https://aclanthology.org/2026.mellm-1.30.pdf
     bibtex: https://aclanthology.org/2026.mellm-1.30.bib
+    image: ./assets/img/teaser_group_merger.png
     notes: Accept
 
   - title: "Beyond English: Uncovering the Multilingual Gap in Vision-Language-Action Models"
@@ -39,6 +43,7 @@ main:
     conference: arXiv preprint arXiv:2606.15714
     pdf: https://arxiv.org/pdf/2606.15714.pdf
     bibtex: https://arxiv.org/abs/2606.15714
+    image: ./assets/img/teaser_mvla.png
     notes: Preprint
 
   - title: "A Survey on Large Language Models with Multilingualism: Recent Advances and New Frontiers"
